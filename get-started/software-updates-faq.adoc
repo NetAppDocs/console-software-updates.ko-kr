@@ -4,7 +4,7 @@ permalink: get-started/software-updates-faq.html
 keywords: ontap update faq, ontap update frequently asked questions, software updates faq, software updates frequently asked questions, troubleshooting 
 summary: 소프트웨어 업데이트에 대한 자주 묻는 질문에 대한 답변을 확인하세요. 
 ---
-= 소프트웨어 업데이트에 대한 자주 묻는 질문
+= 소프트웨어 업데이트 관련 FAQ
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

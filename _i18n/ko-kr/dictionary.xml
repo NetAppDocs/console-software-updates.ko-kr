@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <blocks>
   <block id="f6f16bb8e1efb9727b0dcf9a90373ffb" category="summary">ONTAP 스토리지 시스템을 업그레이드하기 전에 각 ONTAP 버전의 이점과 위험을 이해하세요.</block>
-  <block id="b75c1aac9aa77f2c871639ef1dfb023d" category="doc">소프트웨어 업데이트 사용의 이점과 위험을 이해하기 위해 ONTAP 버전을 비교하세요.</block>
   <block id="49d68f82813e1841cdc24205608d8fe2" category="paragraph">스토리지 시스템에 대한 ONTAP 버전을 업데이트하기 전에 ONTAP 대상 버전과 관련된 이점과 위험을 비교하고 이해하는 것이 매우 중요합니다.</block>
   <block id="0634e55ef28524df4ddd4c1ddfd72bdd" category="paragraph">ONTAP 에서 특정 버전으로 업데이트하는 이점을 파악하기 위해 대상 버전을 선택하고 현재 버전과 비교할 수 있습니다.  또한 ONTAP 의 특정 버전으로 업데이트하면 해결될 위험과 발생할 수 있는 새로운 위험(있는 경우)도 확인할 수 있습니다.</block>
   <block id="f3a29486bed19a90f2da6d007818b427" category="list-title">단계</block>
@@ -20,11 +19,9 @@
   <block id="5283309105a904a39b6bafe0f67055f3" category="list-text">버전을 선택하여 기능상의 이점과 위험 이점을 확인하세요.</block>
   <block id="0fdb0ceffdc4d2d2cdb1f927a8e4bbe5" category="list-text">업데이트 프로세스를 시작하려면 *업데이트 시작*을 선택하세요.</block>
   <block id="8458cbd22efac91a6b68db38492fd62e" category="summary">ONTAP 차단기를 수정하고 ONTAP 업데이트를 완료하는 데 방해가 되는 경고를 확인합니다.</block>
-  <block id="26ba8b9b55e65dc6a858f236255efacb" category="doc">ONTAP 업그레이드 전 소프트웨어 업데이트를 사용하여 모든 차단기를 수정하세요.</block>
   <block id="7d73325ccb71b4870e81c3c8734ba56e" category="paragraph">ONTAP 스토리지 시스템에 대한 ONTAP 대상 버전을 식별한 후에는 모든 차단 요소를 수정하고 확인하고 경고를 검토한 후에 ONTAP 스토리지 시스템을 업데이트해야 합니다.</block>
   <block id="94a69c4493d5709adca25152bd529966" category="paragraph">소프트웨어를 업데이트하기 전에 모든 차단 요소를 수정하고 확인해야 합니다.</block>
   <block id="ba38704965acbf6846952c2bb014de45" category="paragraph">콘솔에는 소프트웨어 업데이트가 필요한 클러스터 목록이 표시됩니다.</block>
-  <block id="b9ba69413eb7f3ff93a8fb2231a03014" category="list-text">스토리지 시스템에 대한 ONTAP 대상 버전을 식별합니다.  ONTAP 대상 버전을 식별하는 방법에 대한 자세한 내용은 다음을 참조하세요.<block ref="811a6bc111a68a7468006fcebcb17b1a" category="inline-link-macro-rx"></block> .</block>
   <block id="33ba4cda6895a31680b2de36d86dab15" category="list-text">ONTAP 대상 버전을 결정한 후 *업데이트 준비*를 선택하여 업데이트 프로세스를 시작합니다.</block>
   <block id="921328cf9f5d7f1029ee8f2b5eb6add6" category="paragraph">차단 및 경고 목록이 표시됩니다.</block>
   <block id="0d3e45ea704fa7abdf905562392b0203" category="list-text">차단기를 선택하면 차단기를 수정하는 방법을 확인할 수 있습니다.</block>
@@ -35,7 +32,6 @@
   <block id="185674eb1bcbdcee59090d2a4854c5bd" category="list-text">*확인* 탭을 선택하면 수정된 차단 사항을 볼 수 있습니다.</block>
   <block id="46ab049c063b4859793fe4d01b477a97" category="list-text">업데이트 과정을 계속하려면 *업데이트 계속*을 선택하세요.</block>
   <block id="0fd40a88a795a27afa35dc3e7dbce97c" category="summary">새롭고 향상된 기능을 활용하려면 ONTAP 스토리지 시스템을 업데이트하세요.</block>
-  <block id="b999d3e2ca0d95fc761f8994426c1b75" category="doc">소프트웨어 업데이트를 사용하여 ONTAP 업데이트 시작</block>
   <block id="0ae470cfcd6da9622bf1c34549a18b77" category="paragraph">ONTAP 대상 버전을 식별하고 모든 차단 요소를 수정하고 확인한 후 이제 ONTAP 스토리지 시스템 업데이트를 시작할 수 있습니다.</block>
   <block id="84159d0a25239d2d4573172d023c46e7" category="list-text">최종 사용자 라이선스 계약을 읽고 동의하세요.</block>
   <block id="7e6935bb4ba08bd2b040fec7140cefe8" category="paragraph">ONTAP 이미지가 검색될 때까지 기다리세요.</block>
@@ -72,7 +68,6 @@
   <block id="4a43cddfeeabba4570c14c252dec0bd1" category="list-text">콘솔에 로그인합니다.</block>
   <block id="3b16a9fc9b35a1c097a64ed8f9fc29ce" category="list-text">콘솔 왼쪽 탐색에서 *상태 &gt; 소프트웨어 업데이트*를 선택합니다.</block>
   <block id="20b41c007263bf3cb834352319595be6" category="summary">ONTAP 업데이트를 진행하기 전에 필수 구성 요소와 요구 사항을 검토하세요.</block>
-  <block id="31dc6a15adf8edc01571240dc04fa15b" category="doc">소프트웨어 업데이트를 사용하여 ONTAP 업데이트를 준비하세요</block>
   <block id="64b0076e7811183337cd856e7da0cf58" category="paragraph">ONTAP 업데이트를 진행하기 전에 필수 구성 요소와 요구 사항을 검토해야 합니다.  소프트웨어 업데이트를 사용하면 시스템, 로그인, 네트워크 접속, 웹 브라우저의 준비 상태를 확인할 수 있습니다.</block>
   <block id="f3d96e033470d8fb9d043aed29754d44" category="paragraph-title">필요한 NetApp Console 역할:</block>
   <block id="34333d2783171ddc2c4a2d45b04576db" category="inline-link-macro">콘솔 액세스 역할에 대해 알아보세요.</block>
@@ -83,7 +78,6 @@
   <block id="b34cd7f587984e9b254885f6d8640801" category="list-text">클러스터의 모든 노드가 AutoSupport 데이터를 전송하고 있습니다.</block>
   <block id="8cb2d0d931dcf081c2e6cdb9235d0efa" category="list-text">노드는 MetroCluster 구성에 있어서는 안 됩니다.</block>
   <block id="2dc7ae12158353c62d51898b1414574d" category="summary">ONTAP 스토리지 시스템을 원활하고 빠르게 업데이트하세요.</block>
-  <block id="798a6e52e04dbe32b660de894b56e6ec" category="doc">소프트웨어 업데이트를 사용하여 ONTAP 빠르게 업데이트하기</block>
   <block id="84d8735e89be78d4528fdfa1c141e25a" category="paragraph">소프트웨어 업데이트를 빠르게 시작하는 데 필요한 단계에 대한 개요는 다음과 같습니다. 각 단계 내의 링크를 클릭하면 자세한 내용을 제공하는 페이지로 이동합니다.</block>
   <block id="06c2cea18679d64399783748fa367bdd" category="inline-image-macro">하나</block>
   <block id="a2d56436fc6737079209e6c74380c5fb" category="paragraph-title"><block ref="58f667aaf05f87159670e12bd9bc076b" category="inline-image-macro-rx" type="image"></block>필수 조건 검토</block>
@@ -101,9 +95,7 @@
   <block id="ca8a2087e5557e317599344687a57391" category="inline-image-macro">삼</block>
   <block id="fb35cdd7029fec15aadbdddd879fa161" category="paragraph-title"><block ref="05b2444faffd66d76e88602ea7dd353f" category="inline-image-macro-rx" type="image"></block>다음은 무엇인가요?</block>
   <block id="a92f42e8a6bb6042f669f3abd9ce4ccc" category="paragraph">ONTAP 스토리지 시스템을 업데이트한 후에는 다음 작업을 수행할 수 있습니다.</block>
-  <block id="20d07d8fbe66f0a93aa19234a6281583" category="paragraph"><block ref="64ffd4ac1c7206890e581f7b5a3f2be9" category="inline-link-macro-rx"></block> .</block>
   <block id="941f5fc8c77cdb1bb6720e3caadbda45" category="summary">소프트웨어 업데이트에 대한 자주 묻는 질문에 대한 답변을 확인하세요.</block>
-  <block id="b33588f2fe268cea60d6a81ad7835c4d" category="doc">소프트웨어 업데이트에 대한 자주 묻는 질문</block>
   <block id="c2ef1770bf177f2640d7a770ceb5cd90" category="paragraph">소프트웨어 업데이트에 대해 자세히 알고 싶거나 문제 해결에 도움이 필요한 경우, 이러한 질문을 검토하면 빠르게 답변을 얻을 수 있습니다.</block>
   <block id="8d1cd15cf644278ec02f2e4f7fac4a36" category="paragraph">*소프트웨어 업데이트 URL은 무엇인가요?*</block>
   <block id="0d6e5faf80b288a1d3277954d0b55ae8" category="inline-link"><block ref="0d6e5faf80b288a1d3277954d0b55ae8" category="inline-link-rx"></block></block>
@@ -301,15 +293,12 @@
   <block id="a1123cd59d7bd876c080c33906ae65ce" category="list-text">*서비스*: 문제와 관련된 서비스를 선택하세요. 예를 들어, * NetApp Console*은 콘솔 내 워크플로 또는 기능과 관련된 기술 지원 문제에 대한 구체적인 내용입니다.</block>
   <block id="987df7518e2afb50a860647c832afd13" category="list-text">*시스템*: 스토리지에 해당되는 경우 * Cloud Volumes ONTAP* 또는 *온프레미스*를 선택한 다음 연관된 작업 환경을 선택합니다.</block>
   <block id="8f8e8a86e5f52b6186a37bdf266c4320" category="paragraph">시스템 목록은 콘솔 조직 범위 내에 있으며, 상단 배너에서 선택한 콘솔 에이전트입니다.</block>
-  <block id="77c89527ec8a9f89b24c5579d19b3b4b" category="paragraph"><block ref="77c89527ec8a9f89b24c5579d19b3b4b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="178fdaf97b1d1577437f11ee9d5e5229" category="paragraph">이 오류는 NSS 계정과 해당 계정과 연결된 기록상 회사가 NetApp Console 계정 일련 번호에 대한 기록상 회사와 동일하지 않다는 것을 의미할 수 있습니다(예: 960xxxx) 또는 작업 환경 일련 번호. 다음 옵션 중 하나를 사용하여 도움을 요청할 수 있습니다.</block>
   <block id="e1100b46295d42ed50ba7a4630710164" category="section-title">지원 사례 관리</block>
   <block id="316508a3483178100806a9d44b49aba2" category="paragraph">콘솔에서 직접 활성화된 지원 사례와 해결된 지원 사례를 보고 관리할 수 있습니다. 귀하의 NSS 계정 및 회사와 관련된 사례를 관리할 수 있습니다.</block>
   <block id="9163e8bca6fd93c080d35ab49e3efdfa" category="list-text">NetApp Console 에서 *도움말 &gt; 지원*을 선택합니다.</block>
   <block id="2019fd19051c3ef493dbbb9ca65bab87" category="list-text">*사례 관리*를 선택하고 메시지가 표시되면 콘솔에 NSS 계정을 추가합니다.</block>
   <block id="75e54e3a6fdbf43ed890669e079d7594" category="paragraph">*사례 관리* 페이지는 콘솔 사용자 계정과 연결된 NSS 계정과 관련된 미해결 사례를 표시합니다. 이는 *NSS 관리* 페이지 상단에 표시되는 NSS 계정과 동일합니다.</block>
-  <block id="8ac6be88c1aa79062825a147fb263b0e" category="list-text">표에 나타나는 열을 변경하려면 다음을 선택하세요.<block ref="500a336e7ba1c54bcffba4e27bda4eb6" category="inline-image-macro-rx" type="image"></block> 그런 다음 표시하려는 열을 선택합니다.</block>
-  <block id="049b7b9fab1242f5e715952973c9474d" category="list-text">기존 사례를 관리하려면 다음을 선택하세요.<block ref="7381d9baeaf62eb099ce84f1a21ed5ca" category="inline-image-macro-rx" type="image"></block> 그리고 사용 가능한 옵션 중 하나를 선택하세요:</block>
   <block id="776abbf4d80cbef17bd3c86ff37b2257" category="paragraph">NetApp Console 과 해당 스토리지 솔루션, 데이터 서비스에 대한 기술 지원을 받으려면 지원 등록이 필요합니다. Cloud Volumes ONTAP 시스템의 주요 워크플로를 활성화하려면 지원 등록도 필요합니다.</block>
   <block id="ba4e23e03f4354a0f1ef2781272c8477" category="paragraph">지원에 등록해도 클라우드 공급자 파일 서비스에 대한 NetApp 지원은 제공되지 않습니다. 클라우드 공급자 파일 서비스, 해당 인프라 또는 서비스를 사용하는 솔루션과 관련된 기술 지원에 대해서는 해당 제품 설명서의 "도움말 받기"를 참조하세요.</block>
   <block id="869a868c87f6fb61410cfd773b4f1bab" category="list-text">NetApp Console 계정 일련 번호를 등록합니다(콘솔의 지원 리소스 페이지에 있는 20자리 960xxxxxxxxx 일련 번호).</block>
@@ -336,19 +325,35 @@
   <block id="043581d1236b7af801106bd8e6625593" category="admonition">이 기능은 ONTAP 9.10.1 이상 버전을 실행 중인 경우에만 사용할 수 있습니다.</block>
   <block id="ece84330c58c78fbf01a4972ddd0296e" category="paragraph">소프트웨어 업데이트가 필요한 클러스터 목록이 표시됩니다.</block>
   <block id="324079baf078478689b1fffe292a58fa" category="list-text">스토리지 시스템의 ONTAP 타겟 버전을 확인합니다.</block>
-  <block id="331ed5269367979dfabf03aff2ac4216" category="paragraph">ONTAP 대상 버전 식별에 대한 자세한 내용은 <block ref="811a6bc111a68a7468006fcebcb17b1a" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
   <block id="d246ea0c2a3ee278bb9416ecc41e65d0" category="list-text">ONTAP 차단 요인을 수정하고 승인합니다.</block>
-  <block id="edd344dfd779af2092f17f0f61d408c3" category="paragraph">차단 문제를 해결하는 방법에 대한 자세한 내용은 <block ref="a0c773d092c5c735a87bc32f8b10113b" category="inline-link-macro-rx"></block>를 참조하십시오.</block>
   <block id="ac1e940e4bc725e8939da550c7be6f8b" category="list-text">모든 노드는 ONTAP 9.10.1 이상 버전에서 실행되어야 합니다.</block>
   <block id="f56500d1f623ea9da301131f3ec22239" category="paragraph">ONTAP 9.10.1 이상 버전을 사용 중인 경우에만 소프트웨어 업데이트를 통해 ONTAP 업데이트를 완료할 수 있습니다.</block>
   <block id="22f284bcf4504118b4d7e9ed2bce2c2e" category="cell">9.12.1 이상</block>
   <block id="b8e707d2be1c734648eb91b029352369" category="cell">9.10.1 ~ 9.12.1</block>
   <block id="0340357851e74773ea730e6a4dc54787" category="cell">9.8에서 9.10.1까지</block>
   <block id="6a154dcd02d5adba24e85f9985e9ef42" category="admonition">Cloud Volumes ONTAP에서는 소프트웨어 업데이트가 지원되지 않습니다.</block>
-  <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">이는 시스템에서 생성된 ID로, 사용자의 이메일 주소와 연결됩니다. *NSS 관리* 페이지의 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 메뉴에서 사용자의 이메일 주소를 확인할 수 있습니다.</block>
-  <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">로그인 자격 증명 토큰을 갱신해야 하는 경우 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 메뉴에 *자격 증명 업데이트* 옵션이 있습니다.</block>
   <block id="2b42ed8b95c44a18fed6f16125eff46e" category="sidebar">ONTAP 대상 버전 9.10.1 이상을 선택하십시오</block>
   <block id="0ee40da0bf64949806c9488a6af02cd9" category="paragraph">소프트웨어 업데이트는 유효한 지원 계약이 있는 경우에 제공됩니다.</block>
+  <block id="3bb05197dcd48b176166dcb5012f8a48" category="doc">소프트웨어 업데이트에서 ONTAP 버전 비교</block>
+  <block id="909023b0c0f1814950e3bd194eff7848" category="doc">소프트웨어 업데이트에서 ONTAP 차단 및 경고 수정</block>
+  <block id="831a964ace40920a830fc7af9902eba0" category="inline-link-macro">ONTAP 버전과 소프트웨어 업데이트 비교</block>
+  <block id="35d9694a11f374a5973bc0f17b415b89" category="list-text">스토리지 시스템의 ONTAP 타겟 버전을 확인합니다. ONTAP 대상 버전 식별에 대한 자세한 내용은 <block ref="a0bfa8805ab7db8e50f13af6753da603" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="79833760484d5dee9033668e0bc8a254" category="doc">소프트웨어 업데이트에서 ONTAP 업데이트를 시작합니다</block>
+  <block id="46c3b82a8c174ee17ea5230b72d30fcd" category="paragraph">ONTAP 대상 버전 식별에 대한 자세한 내용은 <block ref="a0bfa8805ab7db8e50f13af6753da603" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="75bab4206d7be356e14412da05e58915" category="inline-link-macro">소프트웨어 업데이트를 사용하여 ONTAP 차단 및 경고 해결</block>
+  <block id="458ee7c2789c4eb1f053428db463606f" category="paragraph">차단 문제를 해결하는 방법에 대한 자세한 내용은 <block ref="0a0df430679dfb5e93adea513592bdb3" category="inline-link-macro-rx"></block>를 참조하십시오.</block>
+  <block id="f924ced1a25e770e1244b1ab08beb2d7" category="doc">소프트웨어 업데이트에서 ONTAP 업데이트 상태를 확인합니다</block>
+  <block id="c3c936ca27663dd60fad2d80666fbb45" category="doc">소프트웨어 업데이트에서 ONTAP을 업데이트하기 위한 필수 조건</block>
+  <block id="00aa1b8a9615c171cda17751bab406de" category="doc">소프트웨어 업데이트에서 ONTAP을 업데이트하는 빠른 시작</block>
+  <block id="98b4d5edb477fac5b11dd43e884beb61" category="paragraph"><block ref="2f43376abcbec5babf33cf3bc8cbac0a" category="inline-link-macro-rx"></block>.</block>
+  <block id="d203726f33273546f5b9ab496f6855e5" category="doc">소프트웨어 업데이트 관련 FAQ</block>
+  <block id="9cda6e057b80af072c46d398b6147a0e" category="doc">소프트웨어 업데이트 관련 도움말</block>
+  <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e461a14ef18284f75a2b6063d614da64" category="list-text"><block ref="561341289de713dd5ea2cd49d1743cab" category="inline-image-macro-rx" type="image"></block>를 선택한 다음 표시할 열을 선택하여 표에 표시되는 열을 변경합니다.</block>
+  <block id="cb70a108f4a6413201209cb4b6024938" category="list-text"><block ref="babe7781192bcd33c63a8532a0937e8b" category="inline-image-macro-rx" type="image"></block>를 선택하고 사용 가능한 옵션 중 하나를 선택하여 기존 케이스를 관리합니다.</block>
+  <block id="78d291a131fb94757039f284f2381b27" category="doc">NetApp Console에서 지원 등록</block>
+  <block id="9c0825883c050c64e9b59af470120939" category="paragraph"><block ref="9c0825883c050c64e9b59af470120939" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">이는 시스템에서 생성된 ID로, 사용자의 이메일 주소와 연결됩니다. *NSS 관리* 페이지의 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 메뉴에서 사용자의 이메일 주소를 확인할 수 있습니다.</block>
+  <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">로그인 자격 증명 토큰을 갱신해야 하는 경우 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 메뉴에 *자격 증명 업데이트* 옵션이 있습니다.</block>
 </blocks>

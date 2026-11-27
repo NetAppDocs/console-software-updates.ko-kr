@@ -4,7 +4,7 @@ permalink: ONTAP/validate-storage-system-update.html
 keywords: validate status of ontap update, track status of ontap update 
 summary: ONTAP 업데이트 상태를 검증하여 다음에 수행해야 할 단계를 결정합니다. 
 ---
-= ONTAP 스토리지 시스템 업데이트 상태 확인
+= 소프트웨어 업데이트에서 ONTAP 업데이트 상태를 확인합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

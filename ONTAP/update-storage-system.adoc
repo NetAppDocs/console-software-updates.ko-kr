@@ -4,7 +4,7 @@ permalink: ONTAP/update-storage-system.html
 keywords: update ontap storage system 
 summary: 새롭고 향상된 기능을 활용하려면 ONTAP 스토리지 시스템을 업데이트하세요. 
 ---
-= 소프트웨어 업데이트를 사용하여 ONTAP 업데이트 시작
+= 소프트웨어 업데이트에서 ONTAP 업데이트를 시작합니다
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -20,11 +20,11 @@ ONTAP 대상 버전을 식별하고 모든 차단 요소를 수정하고 확인�
 
 . 스토리지 시스템의 ONTAP 타겟 버전을 확인합니다.
 +
-ONTAP 대상 버전 식별에 대한 자세한 내용은 link:../ONTAP/choose-ontap-910-later.html["소프트웨어 업데이트 사용의 이점과 위험을 이해하기 위해 ONTAP 버전을 비교하세요."]을(를) 참조하십시오.
+ONTAP 대상 버전 식별에 대한 자세한 내용은 link:../ONTAP/choose-ontap-910-later.html["ONTAP 버전과 소프트웨어 업데이트 비교"]을(를) 참조하십시오.
 
 . ONTAP 차단 요인을 수정하고 승인합니다.
 +
-차단 문제를 해결하는 방법에 대한 자세한 내용은 link:../ONTAP/fix-blockers-warnings.html["ONTAP 업그레이드 전 소프트웨어 업데이트를 사용하여 모든 차단기를 수정하세요."]를 참조하십시오.
+차단 문제를 해결하는 방법에 대한 자세한 내용은 link:../ONTAP/fix-blockers-warnings.html["소프트웨어 업데이트를 사용하여 ONTAP 차단 및 경고 해결"]를 참조하십시오.
 
 . 최종 사용자 라이선스 계약을 읽고 동의하세요.
 +

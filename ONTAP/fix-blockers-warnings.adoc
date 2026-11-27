@@ -4,7 +4,7 @@ permalink: ONTAP/fix-blockers-warnings.html
 keywords: fix ontap blockers and warnings, ontap update precheck, acknowledge warnings 
 summary: ONTAP 차단기를 수정하고 ONTAP 업데이트를 완료하는 데 방해가 되는 경고를 확인합니다. 
 ---
-= ONTAP 업그레이드 전 소프트웨어 업데이트를 사용하여 모든 차단기를 수정하세요.
+= 소프트웨어 업데이트에서 ONTAP 차단 및 경고 수정
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
@@ -20,7 +20,7 @@ ONTAP 스토리지 시스템에 대한 ONTAP 대상 버전을 식별한 후에�
 +
 콘솔에는 소프트웨어 업데이트가 필요한 클러스터 목록이 표시됩니다.
 
-. 스토리지 시스템에 대한 ONTAP 대상 버전을 식별합니다.  ONTAP 대상 버전을 식별하는 방법에 대한 자세한 내용은 다음을 참조하세요.link:../ONTAP/choose-ontap-910-later.html["소프트웨어 업데이트 사용의 이점과 위험을 이해하기 위해 ONTAP 버전을 비교하세요."] .
+. 스토리지 시스템의 ONTAP 타겟 버전을 확인합니다. ONTAP 대상 버전 식별에 대한 자세한 내용은 link:../ONTAP/choose-ontap-910-later.html["ONTAP 버전과 소프트웨어 업데이트 비교"]을(를) 참조하십시오.
 . ONTAP 대상 버전을 결정한 후 *업데이트 준비*를 선택하여 업데이트 프로세스를 시작합니다.
 +
 차단 및 경고 목록이 표시됩니다.

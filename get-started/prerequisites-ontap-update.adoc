@@ -4,7 +4,7 @@ permalink: get-started/prerequisites-ontap-update.html
 keywords: prerequisites for ontap update, ontap update requirements, ontap update versions, prepare for ontap update 
 summary: ONTAP 업데이트를 진행하기 전에 필수 구성 요소와 요구 사항을 검토하세요. 
 ---
-= 소프트웨어 업데이트를 사용하여 ONTAP 업데이트를 준비하세요
+= 소프트웨어 업데이트에서 ONTAP을 업데이트하기 위한 필수 조건
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/
